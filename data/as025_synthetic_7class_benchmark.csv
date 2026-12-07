@@ -1,0 +1,8 @@
+archetype,n_injected,median_S_joint,recovery_Sjoint_1pctFPR,recovery_Sjoint_0p1pctFPR,recovery_Ntrip2_3p5s,recovery_Ntrip3_3p5s,med_Z_M1,med_Z_M2,med_Z_M3,med_Z_M4,med_Z_M5,run1_med_S_joint,run1_rec_1pct,run1_rec_0p1pct
+1_DarkBH_1ch_AMF,500,4.66,100.0,100.0,0.0,0.0,0.6,0.78,0.0,0.74,6.65,0.47,22.0,0.4
+2_RunawayWD_2ch_HV_XP,500,2.35,99.8,64.2,0.0,0.0,2.66,0.0,0.0,4.24,0.68,1.68,96.8,51.0
+3_DustCollision_2ch_IR_Vari,500,3.03,100.0,82.4,21.6,0.0,0.61,3.29,4.67,0.72,0.7,1.96,99.8,81.4
+4_WDPulsar_3ch_UV_ST_X,500,2.05,98.6,40.6,3.4,0.2,2.74,2.62,3.67,2.4,0.82,1.39,62.4,20.6
+5_Symbiotic_3ch_UV_IR_Vari,500,2.47,99.6,60.6,0.2,0.0,2.7,1.45,4.33,0.78,0.68,1.29,55.6,2.6
+6_MagWD_1ch_XP_Zeeman,500,1.04,26.0,0.4,0.0,0.0,3.02,0.0,0.0,0.79,0.66,1.29,99.2,1.2
+7_ArtifactTrap_AS023_Gonly,500,0.0,0.4,0.0,0.0,0.0,0.61,0.72,0.0,0.77,0.69,0.0,0.4,0.2

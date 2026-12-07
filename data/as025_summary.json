@@ -1,0 +1,73 @@
+{
+  "study_id": "AS-025",
+  "title": "WeirdZone v4: Breaking the Bright-Star Wall in Gaia DR4 with a 100-Model GPU Hurdle Ensemble, Mutual Explaining-Away Diagnostics, and Blind Faint-Sky Discoveries",
+  "author": "Sean Russell",
+  "affiliation": "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia",
+  "n_total_stars": 150267,
+  "n_clean_milky_way": 125594,
+  "n_baseline_train_S0_S1": 102858,
+  "n_gpu_models": 100,
+  "gpu_hardware": "NVIDIA GeForce RTX 4070 Ti SUPER (16 GB VRAM)",
+  "upfront_dr4_vetoes": {
+    "blend_cstar_ipd_gp": 17828,
+    "extragalactic_low_plx_snr": 6845,
+    "as023_gonly_vari": 6642,
+    "as020_orb_alt_lt30d": 80,
+    "as025_scanlaw_p_le210d_amf": 676
+  },
+  "external_archive_matches": {
+    "catwise2020": 129154,
+    "allwise": 106340,
+    "tmass_2mass": 116079,
+    "erass1_main_west": 201,
+    "aavso_vsx": 15370
+  },
+  "baseline_thresholds": {
+    "S_joint_p99": 1.124,
+    "S_joint_p995": 1.352,
+    "S_joint_p999": 2.157
+  },
+  "ablation_run1_vs_run2_15_controls": {
+    "run1_crossmodal_rec_p99": 6,
+    "run1_crossmodal_rec_p999": 1,
+    "run2_corecond_rec_p99": 7,
+    "run2_corecond_rec_p999": 6,
+    "run2_corecond_rec_top5p5pct": 13,
+    "run2_corecond_rec_top14pct": 15,
+    "ar_sco_Z_M3_run1": 0.74,
+    "ar_sco_Z_M3_run2": 5.01,
+    "gaia_bh21_S_joint_run1": 0.0,
+    "gaia_bh21_S_joint_run2": 5.22
+  },
+  "synthetic_7class_run2_1pctFPR": {
+    "1_DarkBH_1ch_AMF": 100.0,
+    "2_RunawayWD_2ch_HV_XP": 99.8,
+    "3_DustCollision_2ch_IR_Vari": 100.0,
+    "4_WDPulsar_3ch_UV_ST_X": 98.6,
+    "5_Symbiotic_3ch_UV_IR_Vari": 99.6,
+    "6_MagWD_1ch_XP_Zeeman": 26.0,
+    "7_ArtifactTrap_AS023_Gonly": 0.4
+  },
+  "synthetic_7class_run2_0p1pctFPR": {
+    "1_DarkBH_1ch_AMF": 100.0,
+    "2_RunawayWD_2ch_HV_XP": 64.2,
+    "3_DustCollision_2ch_IR_Vari": 82.4,
+    "4_WDPulsar_3ch_UV_ST_X": 40.6,
+    "5_Symbiotic_3ch_UV_IR_Vari": 60.6,
+    "6_MagWD_1ch_XP_Zeeman": 0.4,
+    "7_ArtifactTrap_AS023_Gonly": 0.0
+  },
+  "n_weird_islands_allsky": 2,
+  "island_sizes": {
+    "1": 895,
+    "0": 1064
+  },
+  "stage5_autopsy": {
+    "n_vetted": 58,
+    "n_isolated_10as": 30,
+    "n_truly_anonymous": 53,
+    "n_gold_showcase": 12,
+    "n_gold_zero_simbad_refs": 11,
+    "n_stage5_vetoed_impostors": 2
+  }
+}

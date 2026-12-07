@@ -1,0 +1,28 @@
+{
+  "study_id": "AS-025",
+  "file_count": 22,
+  "files": {
+    "data/as025_blind_15_controls_ablation.csv": "4f5a8d3cd59fa201754cd40233b02fac8b7362fde7bdce6631fcfb21f1237634",
+    "data/as025_faint_sky_weird_islands.csv": "eb07749836355e1ace6338ca968aa9b283c1a35d10863e13718b9672d6d96df7",
+    "data/as025_gold_discoveries_showcase.csv": "f5e5983774446a1c336fcf5521766b3831810a8b6f22a6caa097058a826b6489",
+    "data/as025_stage5_vetted_58_discoveries.csv": "124f3e9557045bb506f483bb5d72685328070b15e4f02825b4a649ffeb15ee88",
+    "data/as025_summary.json": "3da955d263b32e7ad1dfac64246e4519f4d2d302ff5b12c02ceffcadfc9eacc8",
+    "data/as025_synthetic_7class_benchmark.csv": "5ee67a26e2297aa111ea4b685e46ab09e7b1227ad44647c6a216a6f168466cbe",
+    "figures/as025_stage5_cutout_sheet_1.png": "cbf63ee3c821673d7963a2bdee7401ff491a3eabdbba4c78fbcbfe9fc0bba237",
+    "figures/as025_stage5_cutout_sheet_2.png": "7ee9bd6a1a5245ace0134ed3827bab96d805c66608bbd0fd8b937439b772c81b",
+    "figures/cutouts/cut_129302606085916800.jpg": "ea090c94e7cd15e0543d02482919a8722d09b92715506a28d40260599b7e523b",
+    "figures/cutouts/cut_2820326936759269760.jpg": "b99124f5c1a7a3f3c6e2c82fb6ebbf1307f5f76b1e80ea8391e635c001558973",
+    "figures/cutouts/cut_2825991173989127168.jpg": "68b8f9d68b5f50cac6d0046a5eaad643426d489fcf9cd6a6dc264fe25469dab5",
+    "figures/cutouts/cut_283776529426355328.jpg": "67c562ac529aee490e0c249f050799e634f57cee5fa480af92aa03ed3c64dd5a",
+    "figures/cutouts/cut_2852194430161948544.jpg": "98eb8c0850162de1835a7c470fe5ef10ce08206c1fc9bd60ffda7a3b5ae6b111",
+    "figures/cutouts/cut_3214320405835578240.jpg": "8237e1d5c36b6ae262f73930e594b062472637abbaf7d31019b0bfcc87ac8ab8",
+    "figures/cutouts/cut_407895621082626944.jpg": "5549c8a819bb5a04b66b604549a5dd9b4e0e079ee3a525235c81ee5b10fd08a1",
+    "figures/cutouts/cut_423837444477904256.jpg": "fa4d5c0912ab9dbf685f0cbc81951d020f72fd8352a713a58b94f411dcaed0e7",
+    "figures/cutouts/cut_6045674374774499456.jpg": "a22b035660a25cf7968c7357d70fda5d939b39ab279f8973a2eb630b4699952a",
+    "figures/cutouts/cut_870618977895158656.jpg": "3e4c2c8a6332d77a1d97e19b1b8a2a17cc5f7453be73b5ecfa4822ade7043989",
+    "figures/fig1_as025_weirdzone_v4_benchmarks_and_ablation.png": "d9c09db495b5453486ee818fb8bbe1215027df4c8a5944232d53eacbf6ad9ee7",
+    "figures/fig2_as025_faint_sky_discoveries_forensics.png": "719495c761eb82e9309d3caf2db3f73c6d47bfade5077436af15b2ca132b57c1",
+    "README.md": "d4c7022dc8d740c6beb020787a00a81e212f26f2fcb5dc47463a327e92f166a2",
+    "verify_as025_pack.py": "22a0d0156743187f60061fc500a8951e3dc8967f95076267ce82f2aff9c2316c"
+  }
+}
