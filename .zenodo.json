@@ -1,0 +1,27 @@
+{
+  "title": "Twelve Visually Verified Faint-Sky Gaia DR4 Discoveries: Coupled Optical-IR Dusty Dippers, Kicked Halo Dark-Companion Orbits, and Sub-Main-Sequence Void Systems (AS-025)",
+  "upload_type": "dataset",
+  "description": "Open-data reproducibility archive for Space Dealer Astronomy Study AS-025 (Slop Dealer Research Institute, Perth, WA, Australia). Most of the rarest compact objects in the Milky Way live on the faint sky (G = 14 to 19.5), beyond the reach of high-resolution Gaia RVS spectroscopy: white-dwarf pulsars, hypervelocity supernova Ia survivors, dusty variable stars, and faint M-dwarfs or white dwarfs orbiting invisible neutron stars and black holes like Day-4 discovery Gaia-BH21 (G = 18.30). Surveying 150,267 faint-sky Gaia DR4 stars cross-matched against CatWISE2020, AllWISE, 2MASS, eROSITA eRASS1, AAVSO VSX, NEOWISE-R, and ZTF DR23 yields 12 visually verified, isolated, uncatalogued faint-sky discoveries across four physical classes: - Coupled optical and 10-year mid-IR dusty dippers undergoing synchronized multi-band fading (DR4 423837444477904256 with dW1 = 0.70 mag and ZTF dg = 1.19 mag; DR4 407895621082626944 with dW2 = 0.53 mag and ZTF dg = 0.77 mag), plus a 2.8-mag fading isolated M-dwarf (DR4 283776529426355328) and a high-latitude (b = -26 deg) dusty dipper (DR4 129302606085916800). - A sub-main-sequence HR-void triple-signal system (DR4 3214320405835578240) combining a 441 d AMF = 1.57 Msun astrometric orbit, extreme warm-dust excess (W1 - W3 = +4.74 mag), and 0.76-mag ZTF variability. - Six long-period (P = 486-1,646 d) kicked-halo and faint M-dwarf dark-companion binary candidates (M2 >= 1.11-2.06 Msun, zero P <= 210 d scan-law aliases, all independently confirmed by elevated Gaia DR3 RUWE = 1.49-2.25), highlighted by 384 km/s halo binary DR4 870618977895158656 (M2 >= 1.47 Msun) and. Full interactive paper and figures: https://slopdealer.com/research/papers/as-025/",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Gaia DR4",
+    "astronomy",
+    "open data",
+    "Space Dealer",
+    "stellar variability",
+    "multi-modal anomaly detection"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://slopdealer.com/research/papers/as-025/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
