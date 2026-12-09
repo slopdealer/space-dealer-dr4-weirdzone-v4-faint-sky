@@ -7,6 +7,8 @@
 
 > **Correction notice (9 December 2026).** Prior designations are credited for 1 catalogued object; 6 cross-references to earlier studies are added. See the [notice at the end of this file](#correction-notice-9-december-2026) and `data/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
 
+> **Standard checks notice (9 December 2026).** Notes are added for 4 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `data/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Abstract
 
 
@@ -126,3 +128,14 @@ Objects also reported in an earlier study of this programme:
 - `3214320405835578240`: first reported in AS-014 (https://slopdealer.com/research/papers/as-014/).
 - `6045674374774499456`: first reported in AS-014 (https://slopdealer.com/research/papers/as-014/).
 - `870618977895158656`: first reported in AS-014 (https://slopdealer.com/research/papers/as-014/).
+
+## Standard checks notice (9 December 2026)
+
+Every catalogue object of this programme has been re-examined with a set of standard astronomical checks: orbit and velocity consistency, lens geometry, contamination of the image by neighbouring sources, and comparison with catalogues published by other groups. 4 objects of this study are affected: for **4** a note is added and the status is unchanged. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `data/standard_checks_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | Note |
+| --- | --- | --- | --- |
+| `2820326936759269760` | Faint-Compact DR4 269760 | Unchanged: Gold Discovery | The orbit falls below the published parallax-significance cut for Gaia astrometric orbits (S/N 13.3 against 19.1 needed), so it needs independent velocities. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 13.3 against 19.1 needed), so it is a lower-confidence orbit. |
+| `3214320405835578240` | Void-Disk+BH DR4 578240 | Unchanged: Under Review (No Velocity Constraint) | Listed in the ZTF periodic-variable catalogue (Chen et al. 2020); its position, colours and variability fit a young star with an edge-on disk near Orion, and its astrometric orbit fails the published parallax reliability cut. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 13.6 against 45.4 needed), so it is a lower-confidence orbit. |
+| `6045674374774499456` | Faint-Compact DR4 499456 | Unchanged: Gold Discovery | The orbit falls below the published parallax-significance cut for Gaia astrometric orbits (S/N 7.1 against 14.9 needed); the star moves at a disk speed of about 62 km/s, not a halo speed. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 7.1 against 14.9 needed), so it is a lower-confidence orbit. |
+| `870618977895158656` | Faint-Compact DR4 158656 | Unchanged: Gold Discovery | The orbit falls below the published parallax-significance cut for Gaia astrometric orbits (S/N 7.6 against 13.9 needed), so it needs independent velocities. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 7.6 against 13.9 needed), so it is a lower-confidence orbit. |
