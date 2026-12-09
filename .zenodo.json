@@ -1,7 +1,7 @@
 {
   "title": "Twelve Faint-Sky Gaia DR4 Anomaly Candidates: Optical-Infrared Dusty Dippers, Long-Period Dark-Companion Orbits, and a Possible Young Star near Orion (AS-025)",
   "upload_type": "dataset",
-  "description": "Open-data archive for Space Dealer Astronomy Study AS-025 (Slop Dealer Research Institute, Perth, WA, Australia). Most of the rarest compact objects in the Milky Way lie on the faint sky (G = 14 to 19.5), beyond the magnitude limit of high-resolution Gaia radial-velocity spectroscopy: white-dwarf pulsars, hypervelocity supernova Ia survivors, stars obscured by circumstellar dust clouds, and faint red dwarfs or white dwarfs orbiting invisible neutron stars and black holes such as Gaia-BH21 (G = 18.30). Surveying 150,267 faint-sky Gaia DR4 stars cross-matched against CatWISE2020, AllWISE, 2MASS, eROSITA eRASS1, AAVSO VSX, 10-year NEOWISE-R infrared light curves, 7.5-year ZTF DR23 optical light curves, Gaia DR3, and DESI Legacy Imaging Surveys DR10 / Pan-STARRS1 optical imaging isolates 12 visually verified, isolated, uncatalogued faint-sky discoveries (11/12 with zero SIMBAD references and 12/12 unlisted in AAVSO VSX): - Coupled optical and 10-year mid-infrared dusty dippers: Two isolated stars (DR4 423837444477904256 and DR4 407895621082626944) undergoing synchronized optical fading (ZTF dg = 0.77-1.19 mag) and mid-infrared dimming (NEOWISE dW1/dW2 = 0.53-0.70 mag), alongside an isolated M-dwarf exhibiting 2.8-mag optical fading (DR4 283776529426355328) and a high-latitude (b = -26.0 deg) dusty dipper (DR4 129302606085916800). - A sub-main-sequence HR-void disk-and-orbit system: DR4 3214320405835578240, an isolated point source sitting below the main sequence while combining a 441.0 d astrometric orbit (AMF = 1.566 Msun), strong warm-dust excess (W1 - W3 = +4.74 mag), and. Full paper: https://slopdealer.com/research/papers/as-025/",
+  "description": "A multi-archive anomaly search of 150,267 faint Gaia DR4 stars (G = 14.0 to 19.5) returns 12 isolated candidates, none listed in AAVSO VSX: five dusty dippers with coupled optical and mid-infrared dimming, a sub-main-sequence infrared-excess star near Orion that is probably a young star with an edge-on disk, and six long-period astrometric binaries with candidate massive dark companions. Six of the twelve were first reported in AS-014 and five are already listed in the ATLAS or ZTF variable catalogues. Companion masses are Monte Carlo medians that depend on assumed primary masses, only two exceed 1.4 solar masses with probability above 0.9, and four orbits fail the published Gaia parallax reliability cut. Conditioning each data channel only on the star's basic state raised the number of 15 known exotic controls above the 99.9th percentile from 1 to 6, but those controls were reused to choose the design. Version 1.2.0 (2026-12-09) carries the revised title and summary, a correction notice with cross-references to earlier work and a table of objects relabelled or annotated after standard checks. It supersedes version 1.1.0. Full paper: https://slopdealer.com/research/papers/as-025/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -24,5 +24,6 @@
       "relation": "isSupplementTo",
       "scheme": "url"
     }
-  ]
+  ],
+  "publication_date": "2026-12-09"
 }
