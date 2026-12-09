@@ -3,6 +3,8 @@
 **Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)  
 **Study ID:** `AS-025` | **Paper:** https://slopdealer.com/research/papers/as-025/ | **Zenodo DOI:** [10.5281/zenodo.24930350](https://doi.org/10.5281/zenodo.24930350) (Concept: [10.5281/zenodo.24930348](https://doi.org/10.5281/zenodo.24930348)) | **Published:** 2026-12-07
 
+> **Correction notice (9 December 2026).** Prior designations are credited for 1 catalogued object; 6 cross-references to earlier studies are added. See the [notice at the end of this file](#correction-notice-9-december-2026) and `data/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Abstract
 
 
@@ -105,3 +107,20 @@ python verify_as025_pack.py
 - **Published Exotic Controls:** Shen et al. (2018, *ApJ*, `D6-1/2/3`); Vennes et al. (2017, *Science*, `LP 40-365`); Raddi et al. (2019, *MNRAS*); Marsh et al. (2016, *Nature*, `AR Sco`); Pelisoli et al. (2023, *Nature Astronomy*, `J1912-4410`); Caiazzo et al. (2021, *Nature*, `ZTF J1901+1458`); Kenworthy et al. (2023, *Nature*, `ASASSN-21qj`); Boyajian et al. (2016, *MNRAS*, `KIC 8462852`).
 - **External Surveys & Statistical Methods:** Marocco et al. (2021, *ApJS*, `CatWISE2020`); Wright et al. (2010, *AJ*, `AllWISE`); Mainzer et al. (2014, *ApJ*, `NEOWISE-R`); Skrutskie et al. (2006, *AJ*, `2MASS`); Merloni et al. (2024, *A&A*, `eROSITA eRASS1` via NASA HEASARC); Bellm et al. (2019, *PASP*, `ZTF` via IRSA); Dey et al. (2019, *AJ*, `LS-DR10`); Chambers et al. (2016, `Pan-STARRS DR1`); Watson et al. (2006, `AAVSO VSX`); Wenger et al. (2000, `SIMBAD`); Lakshminarayanan et al. (2017, *NeurIPS*, Deep Ensembles); McInnes et al. (2018, `UMAP`); Campello et al. (2013, `HDBSCAN`).
 - **Space Dealer Register Cross-References:** Register entry `AS-025` (Space Dealer Astronomy Programme, Slop Dealer Research Institute); related studies `AS-020` (crediting blind recovery `DR4 2514890646742095872`), `AS-022`, `AS-023`, `AS-026`, `AS-027`, and `AS-028`.
+
+## Correction notice (9 December 2026)
+
+An error was found in the automated SIMBAD lookup used across this programme: it could miss existing identifications. Every catalogue object from this study has now been re-checked against SIMBAD within 3 arcseconds. Of the 1 object with a specific SIMBAD type or at least five references: **1** is a catalogued object for which this study reports a property not listed in SIMBAD; its status is unchanged and the prior designation is credited below. 6 objects presented in this study were also reported in an earlier study of this programme. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `data/prior_identifications_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | SIMBAD identifier | SIMBAD type | References | Status and note |
+| --- | --- | --- | --- | --- | --- |
+| `387288200493625728` | Dust-Dipper DR4 625728 | Gaia DR3 387288200493625728 | emission-line star | 1 | Status unchanged. |
+
+Objects also reported in an earlier study of this programme:
+
+- `2820326936759269760`: first reported in AS-014 (https://slopdealer.com/research/papers/as-014/).
+- `2825991173989127168`: first reported in AS-014 (https://slopdealer.com/research/papers/as-014/).
+- `2852194430161948544`: first reported in AS-014 (https://slopdealer.com/research/papers/as-014/).
+- `3214320405835578240`: first reported in AS-014 (https://slopdealer.com/research/papers/as-014/).
+- `6045674374774499456`: first reported in AS-014 (https://slopdealer.com/research/papers/as-014/).
+- `870618977895158656`: first reported in AS-014 (https://slopdealer.com/research/papers/as-014/).
