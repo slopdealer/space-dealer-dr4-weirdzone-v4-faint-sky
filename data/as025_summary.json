@@ -1,13 +1,12 @@
 {
   "study_id": "AS-025",
-  "title": "WeirdZone v4: Breaking the Bright-Star Wall in Gaia DR4 with a 100-Model GPU Hurdle Ensemble, Mutual Explaining-Away Diagnostics, and Blind Faint-Sky Discoveries",
+  "title": "Twelve Faint-Sky Gaia DR4 Anomaly Candidates: Optical-Infrared Dusty Dippers, Long-Period Dark-Companion Orbits, and a Possible Young Star near Orion",
   "author": "Sean Russell",
   "affiliation": "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia",
   "n_total_stars": 150267,
   "n_clean_milky_way": 125594,
   "n_baseline_train_S0_S1": 102858,
-  "n_gpu_models": 100,
-  "gpu_hardware": "NVIDIA GeForce RTX 4070 Ti SUPER (16 GB VRAM)",
+  "n_models": 100,
   "upfront_dr4_vetoes": {
     "blend_cstar_ipd_gp": 17828,
     "extragalactic_low_plx_snr": 6845,

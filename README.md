@@ -9,6 +9,8 @@
 
 > **Standard checks notice (9 December 2026).** Notes are added for 4 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `data/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.2.0 predate this notice.
 
+> **Light-curve check (10 December 2026).** The light curve of the young star candidate near Orion repeats with a period that matches its Gaia DR4 astrometric orbit. This supports a real binary and adds a caveat on the companion mass. See the [section in this file](#light-curve-check-10-december-2026), `data/lightcurve_check_20261210.csv` and `figures/lightcurve_check_20261210.png`. Archived versions before 1.3.0 predate this check.
+
 ## Abstract
 
 
@@ -77,7 +79,7 @@ A controlled two-run ablation on `15` unlabelled real exotic controls and `3,500
 - **Core-state conditioning (`M_k | C`, Run 2) with independent hurdle survival heads:** Eliminating cross-modal leakage lifts `6/15` real controls above the `99.9th` percentile (`4/15` at or above the `99.97th`; about `400x` enrichment at `0.1%` FPR: `Gaia-BH21` `100.00%`, `D6-1` `99.99%`, `Gaia-BH3` `99.98%`, `AR Sco` `99.97%` with `Z_M3 = 5.01`, `D6-2` `99.97%`, `D6-3` `99.97%`), `7/15` above `99.0%`, `13/15` above `94.5%`, and `15/15` above `86.3%`.
 - **Synthetic Stress Test (`3,500` injections):** Achieves `100.0%` recovery at both `1%` and `0.1%` FPR on injected faint dark black holes (`median S_joint = 4.66`), `100.0%` (`82.4%` at `0.1%` FPR) on dust collisions, `99.8%` (`64.2%`) on runaway white dwarfs, `99.6%` (`60.6%`) on symbiotics, `98.6%` (`40.6%`) on white-dwarf pulsars, `26.0%` on single-channel magnetic white dwarfs (motivating covariance whitening in follow-up study `AS-026`), and `0.4%` at `1%` FPR (`0.0%` at `0.1%` FPR) on injected `AS-023` `G`-only close-pair artifact traps.
 
-![Figure 3: Controlled two-run ablation demonstrating the Mutual Explaining-Away Effect across 15 blind real exotic controls and 3,500 synthetic injections](figures/fig1_as025_weirdzone_v4_benchmarks_and_ablation.png)
+![Figure 3: Controlled two-run ablation demonstrating the Mutual Explaining-Away Effect across 15 blind real exotic controls and 3,500 synthetic injections](figures/fig1_as025_benchmarks_and_ablation.png)
 
 
 ## 4. Discussion and Observational Follow-Up
@@ -139,3 +141,27 @@ Every catalogue object of this programme has been re-examined with a set of stan
 | `3214320405835578240` | Void-Disk+BH DR4 578240 | Unchanged: Under Review (No Velocity Constraint) | Listed in the ZTF periodic-variable catalogue (Chen et al. 2020); its position, colours and variability fit a young star with an edge-on disk near Orion, and its astrometric orbit fails the published parallax reliability cut. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 13.6 against 45.4 needed), so it is a lower-confidence orbit. |
 | `6045674374774499456` | Faint-Compact DR4 499456 | Unchanged: Gold Discovery | The orbit falls below the published parallax-significance cut for Gaia astrometric orbits (S/N 7.1 against 14.9 needed); the star moves at a disk speed of about 62 km/s, not a halo speed. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 7.1 against 14.9 needed), so it is a lower-confidence orbit. |
 | `870618977895158656` | Faint-Compact DR4 158656 | Unchanged: Gold Discovery | The orbit falls below the published parallax-significance cut for Gaia astrometric orbits (S/N 7.6 against 13.9 needed), so it needs independent velocities. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 7.6 against 13.9 needed), so it is a lower-confidence orbit. |
+
+## Light-curve check (10 December 2026)
+
+The young star candidate near Orion (Gaia DR4 `3214320405835578240`) has a Gaia DR4 astrometric orbit with period 440.96 +/- 4.42 d, eccentricity 0.31 +/- 0.11 and inclination 93.4 deg, so the orbit is seen almost edge-on. We examined its Gaia DR4 G light curve (76 epochs, 2014 to 2019) together with ZTF g and r light curves (333 and 407 epochs, 2018 to 2025).
+
+The star brightens by about 0.3 to 0.5 mag over roughly half of each cycle, and the pattern repeats across the eleven years covered. A sine fit to the three light curves together gives a photometric period of 451.8 d. Resampling whole observing seasons gives an uncertainty of 12 d, so the photometric and astrometric periods agree within one standard error.
+
+The periodicity in the light curve is found independently of the astrometry, so it supports a real binary with a period near 440 to 450 days. It also adds a caveat. When a variable star has an unresolved companion, its changing brightness shifts the centre of light that Gaia measures. Part of the astrometric signal may then come from the variability, and the companion mass given in this study may be biased. Periodic brightening locked to the orbit is known in young eccentric binaries in which the orbit drives accretion onto the stars, for example DQ Tau (Mathieu et al. 1997). Spectra taken across one cycle would test this reading.
+
+| quantity | value |
+| --- | --- |
+| photometric period (d), sine fit to Gaia G, ZTF g and ZTF r | 451.8 |
+| bootstrap standard deviation, epochs resampled (d) | 1.5 |
+| bootstrap standard deviation, observing seasons resampled (d) | 12.3 |
+| Gaia DR4 astrometric period (d) | 440.96 |
+| Gaia DR4 astrometric period error (d) | 4.42 |
+| Gaia DR4 eccentricity | 0.31 +- 0.11 |
+| Gaia DR4 inclination (deg) | 93.4 |
+| peak-to-peak of the binned folded light curve (mag) | 0.47 |
+| epochs: ZTF g / ZTF r / Gaia G | 333 / 407 / 76 |
+
+Machine-readable copy: `data/lightcurve_check_20261210.csv`.
+
+![Light-curve check, 10 December 2026](figures/lightcurve_check_20261210.png)

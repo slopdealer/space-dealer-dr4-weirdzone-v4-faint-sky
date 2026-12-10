@@ -1,7 +1,7 @@
 {
   "title": "Twelve Faint-Sky Gaia DR4 Anomaly Candidates: Optical-Infrared Dusty Dippers, Long-Period Dark-Companion Orbits, and a Possible Young Star near Orion (AS-025)",
   "upload_type": "dataset",
-  "description": "A multi-archive anomaly search of 150,267 faint Gaia DR4 stars (G = 14.0 to 19.5) returns 12 isolated candidates, none listed in AAVSO VSX: five dusty dippers with coupled optical and mid-infrared dimming, a sub-main-sequence infrared-excess star near Orion that is probably a young star with an edge-on disk, and six long-period astrometric binaries with candidate massive dark companions. Six of the twelve were first reported in AS-014 and five are already listed in the ATLAS or ZTF variable catalogues. Companion masses are Monte Carlo medians that depend on assumed primary masses, only two exceed 1.4 solar masses with probability above 0.9, and four orbits fail the published Gaia parallax reliability cut. Conditioning each data channel only on the star's basic state raised the number of 15 known exotic controls above the 99.9th percentile from 1 to 6, but those controls were reused to choose the design. Version 1.2.0 (2026-12-09) carries the revised title and summary, a correction notice with cross-references to earlier work and a table of objects relabelled or annotated after standard checks. It supersedes version 1.1.0. Full paper: https://slopdealer.com/research/papers/as-025/",
+  "description": "A multi-archive anomaly search of 150,267 faint Gaia DR4 stars (G = 14.0 to 19.5) returns 12 isolated candidates, none listed in AAVSO VSX: five dusty dippers with coupled optical and mid-infrared dimming, a sub-main-sequence infrared-excess star near Orion that is probably a young star with an edge-on disk, and six long-period astrometric binaries with candidate massive dark companions. Six of the twelve were first reported in AS-014 and five are already listed in the ATLAS or ZTF variable catalogues. Companion masses are Monte Carlo medians that depend on assumed primary masses, only two exceed 1.4 solar masses with probability above 0.9, and four orbits fail the published Gaia parallax reliability cut. Conditioning each data channel only on the star's basic state raised the number of 15 known exotic controls above the 99.9th percentile from 1 to 6, but those controls were reused to choose the design. Version 1.3.0 (2026-12-10) adds a light-curve check in which Gaia DR4 and ZTF light curves of the young star candidate near Orion repeat with the period of its astrometric orbit. It supersedes version 1.2.0. Full paper: https://slopdealer.com/research/papers/as-025/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -25,5 +25,5 @@
       "scheme": "url"
     }
   ],
-  "publication_date": "2026-12-09"
+  "publication_date": "2026-12-10"
 }

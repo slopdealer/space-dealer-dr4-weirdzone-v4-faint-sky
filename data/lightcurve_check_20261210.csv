@@ -1,0 +1,10 @@
+quantity,value
+"photometric period (d), sine fit to Gaia G, ZTF g and ZTF r",451.8
+"bootstrap standard deviation, epochs resampled (d)",1.5
+"bootstrap standard deviation, observing seasons resampled (d)",12.3
+Gaia DR4 astrometric period (d),440.96
+Gaia DR4 astrometric period error (d),4.42
+Gaia DR4 eccentricity,0.31 +- 0.11
+Gaia DR4 inclination (deg),93.4
+peak-to-peak of the binned folded light curve (mag),0.47
+epochs: ZTF g / ZTF r / Gaia G,333 / 407 / 76

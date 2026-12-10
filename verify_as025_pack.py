@@ -1,4 +1,4 @@
-"""Standalone Zero-Dependency Python Stdlib 16-Check Verifier for AS-025 (WeirdZone v4)."""
+"""Standalone Python standard-library verifier (16 checks) for study AS-025."""
 from __future__ import annotations
 
 import csv
@@ -41,7 +41,7 @@ def main() -> int:
         DATA / "as025_faint_sky_weird_islands.csv",
         DATA / "as025_stage5_vetted_58_discoveries.csv",
         DATA / "as025_gold_discoveries_showcase.csv",
-        FIGS / "fig1_as025_weirdzone_v4_benchmarks_and_ablation.png",
+        FIGS / "fig1_as025_benchmarks_and_ablation.png",
         FIGS / "fig2_as025_faint_sky_discoveries_forensics.png",
         PACK / "manifest.json",
     ]
@@ -55,9 +55,9 @@ def main() -> int:
     s5 = load_csv(DATA / "as025_stage5_vetted_58_discoveries.csv")
     gold = load_csv(DATA / "as025_gold_discoveries_showcase.csv")
 
-    # 2. Sample size & 100 GPU models
-    check("02_sample_and_gpu_models", summary["n_total_stars"] == 150267 and summary["n_clean_milky_way"] == 125594 and summary["n_gpu_models"] == 100,
-          f"total={summary['n_total_stars']}, clean={summary['n_clean_milky_way']}, models={summary['n_gpu_models']}")
+    # 2. Sample size and 100 ensemble models
+    check("02_sample_and_models", summary["n_total_stars"] == 150267 and summary["n_clean_milky_way"] == 125594 and summary["n_models"] == 100,
+          f"total={summary['n_total_stars']}, clean={summary['n_clean_milky_way']}, models={summary['n_models']}")
 
     # 3. Upfront Day-4 DR4 vetoes recorded
     vt = summary["upfront_dr4_vetoes"]
@@ -114,7 +114,7 @@ def main() -> int:
           f"n_orbs={len(g_orbs)}, min_P={min(float(r['nss_period']) for r in g_orbs):.1f}d, min_M2={min(float(r['m2_dark_min_msun']) for r in g_orbs):.2f}")
 
     # 14. Both 300-DPI figures are valid non-trivial PNGs (>150 KB)
-    f1_sz = (FIGS / "fig1_as025_weirdzone_v4_benchmarks_and_ablation.png").stat().st_size
+    f1_sz = (FIGS / "fig1_as025_benchmarks_and_ablation.png").stat().st_size
     f2_sz = (FIGS / "fig2_as025_faint_sky_discoveries_forensics.png").stat().st_size
     check("14_figures_valid_png", f1_sz > 150000 and f2_sz > 150000, f"fig1={f1_sz:,}B, fig2={f2_sz:,}B")
 
