@@ -4,9 +4,9 @@
   "files": {
     "data/as025_blind_15_controls_ablation.csv": "88cd3f341f3363123a8130f384cc2a3acd64400a017a6aeb21bcaf2a1acc0454",
     "data/as025_faint_sky_weird_islands.csv": "ad49dfeac20349cc0b753fdddb33198236984241a269c445fca167c1ae84adf0",
-    "data/as025_gold_discoveries_showcase.csv": "5b830986104dfc1a1fb32cd846ee0081c6063c6a4e8601c6e271a44a5d6adafe",
-    "data/as025_stage5_vetted_58_discoveries.csv": "430b584462d6d70b9433b11b5fdaffd3eef1a874db55b819d3f9c95597026b08",
-    "data/as025_summary.json": "d1631f04cb0777c390d41f888a556dc5f84f48668e985e24806186b2790c38fc",
+    "data/as025_gold_discoveries_showcase.csv": "4ca9b913b51ab5fcc1128cc0e2ae22d7801a4d3d423eedac405ab7363d40174d",
+    "data/as025_stage5_vetted_58_discoveries.csv": "c98f91b52b3c956e665c855fad5624c0b9f1a21467bf51037bf90f11f23b21ab",
+    "data/as025_summary.json": "e11e3bba10ea590bc410bf8b6455b78b52488c611bd8579853113f54155f8bfe",
     "data/as025_synthetic_7class_benchmark.csv": "862a79158e8206955dece52f77b2cf3edb4f71b358d92345795cc287b147c4fe",
     "data/lightcurve_check_20261210.csv": "07518f2e53e2445a88f3180a0dcab01b98499d5bec2f3a87916bfa64b21a6883",
     "figures/as025_stage5_cutout_sheet_1.png": "cbf63ee3c821673d7963a2bdee7401ff491a3eabdbba4c78fbcbfe9fc0bba237",
@@ -24,7 +24,7 @@
     "figures/fig1_as025_benchmarks_and_ablation.png": "d9c09db495b5453486ee818fb8bbe1215027df4c8a5944232d53eacbf6ad9ee7",
     "figures/fig2_as025_faint_sky_discoveries_forensics.png": "719495c761eb82e9309d3caf2db3f73c6d47bfade5077436af15b2ca132b57c1",
     "figures/lightcurve_check_20261210.png": "07539a481e98916f8bc5ebe9ba5a6f42d0edcdb7321a5babe465ff2be507f200",
-    "README.md": "af8982cc9d181ea0ec2aac5020f3d41315c3d818c5bec0c3e00903422262c724",
-    "verify_as025_pack.py": "cdc38e6a7f4c3db497746b1732c09f4d99626047d1ba8d6b52dc4f90e4009c57"
+    "README.md": "55f2734ca1065162a01d2c972ec931a092c046e77845d18c529878a2ae75c7a8",
+    "verify_as025_pack.py": "26bce2cc4437c9590d0cfe86ccd4e17417d824a326210298dbd3e8d85f2696c7"
   }
 }

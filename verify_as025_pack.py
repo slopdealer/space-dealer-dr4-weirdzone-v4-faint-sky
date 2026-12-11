@@ -92,9 +92,10 @@ def main() -> int:
 
     # 10. Stage 5 autopsy count & isolation/anonymity counts
     n_iso = sum(1 for r in s5 if r["isolated_10as"] == "True")
-    n_anon = sum(1 for r in s5 if r["truly_anonymous"] == "True")
-    check("10_stage5_autopsy_counts", len(s5) == 58 and n_iso == 30 and n_anon == 53,
-          f"vetted={len(s5)}, isolated={n_iso}, anonymous={n_anon}")
+    n_lowref = sum(1 for r in s5 if r["simbad_nbref_le_1"] == "True")
+    lowref_matches = all((r["simbad_nbref_le_1"] == "True") == (int(float(r["simbad_nbref"])) <= 1) for r in s5)
+    check("10_stage5_autopsy_counts", len(s5) == 58 and n_iso == 30 and n_lowref == 53 and lowref_matches,
+          f"vetted={len(s5)}, isolated={n_iso}, SIMBAD nbref<=1={n_lowref}, flags_match={lowref_matches}")
 
     # 11. Gold showcase has 12 isolated discoveries, zero SIMBAD galaxies, zero P<=210 d orbits
     bad_gal = [r["source_id"] for r in gold if r.get("simbad_otype", "") == "G"]

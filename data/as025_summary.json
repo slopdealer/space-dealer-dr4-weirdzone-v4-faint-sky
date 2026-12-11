@@ -64,9 +64,9 @@
   "stage5_autopsy": {
     "n_vetted": 58,
     "n_isolated_10as": 30,
-    "n_truly_anonymous": 53,
     "n_gold_showcase": 12,
     "n_gold_zero_simbad_refs": 11,
-    "n_stage5_vetoed_impostors": 2
+    "n_stage5_vetoed_impostors": 2,
+    "n_simbad_nbref_le_1": 53
   }
 }
